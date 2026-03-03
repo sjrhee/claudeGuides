@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__aidocs__list_products",
+      "mcp__aidocs__search_docs",
+      "mcp__aidocs__get_toc",
+      "Bash(journalctl:*)",
+      "Bash(openscad:*)",
+      "Bash(sort:*)",
+      "Bash(du:*)",
+      "Bash(find:*)",
+      "Bash(dpkg:*)",
+      "Bash(apt list:*)",
+      "Bash(pip:*)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "aidocs"
+  ]
+}

@@ -58,3 +58,18 @@ Hookify → 패턴 매칭 메시지 주입
 스킬 → 반복 워크플로우 패키지
 에이전트 → 복잡한 자율 멀티스텝 작업
 ```
+
+---
+
+## 실전 예시 파일 (`examples/`)
+
+| 경로 | 설명 |
+|------|------|
+| [`examples/agents/`](examples/agents/) | 커스텀 에이전트 4종 (architect-conductor, modular-code-architect, code-reviewer, code-simplifier) |
+| [`examples/settings/settings.json`](examples/settings/settings.json) | 정리된 전역 설정 (권한 패턴 예시) |
+| [`examples/settings/settings.local.json`](examples/settings/settings.local.json) | 로컬 설정 (MCP 서버 활성화 예시) |
+| [`examples/memory/MEMORY.md`](examples/memory/MEMORY.md) | 자동 메모리 파일 예시 |
+| [`examples/CLAUDE.md`](examples/CLAUDE.md) | 프로젝트 CLAUDE.md 작성 예시 (FastAPI + React) |
+| [`examples/.mcp.json`](examples/.mcp.json) | MCP 서버 설정 예시 (GitHub, Postgres, context7) |
+| [`examples/skills/SKILL.md`](examples/skills/SKILL.md) | 커스텀 스킬 예시 (테스트 러너) |
+| [`examples/hooks/`](examples/hooks/) | Hookify 규칙 예시 (위험 명령 경고, 시크릿 차단) |
